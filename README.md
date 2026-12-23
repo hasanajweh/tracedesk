@@ -2,6 +2,8 @@
 
 A practice inbox for investigating AI support cases. Start with a customer’s message, check the evidence, then write a reply or prepare an engineering handoff.
 
+[Live demo](https://tracedesk-seven.vercel.app)
+
 **[Read the 429 case study](docs/cases/TD-1042.md)** · [Build plan](docs/ROADMAP.md) · [Architecture](docs/ARCHITECTURE.md) · [دليل الشغل بالعربي](docs/START-AR.md)
 
 ![TraceDesk inbox with the sample 429 case and its investigation checklist](docs/workspace.png)
